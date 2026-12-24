@@ -1,0 +1,14 @@
+- SYM.log: ten circumference families, exact deterministic quotient graph, potential inequalities and repeated complete normalized vector.
+- AXIAL.log: five perpendicular transfer families, exact potential inequalities and repeated vector.
+- UNQUOTIENTED.log: six full unquotiented circumference controls.
+- DIRECT.log: all 26 cases with m*n<=24 direct exhaustive bootstrap seed count verification.
+- FORMULAS.log: formula comparison and 50 overlap checks.
+- CONTROLS.log: direct witnesses replayed separately in Python and unquotiented minima checked.
+
+- ANALYTIC.log: 595 explicit constructions for n=2,3 and m=4, verified by literal queue simulation.
+- Replayed Python periodic/axial scripts after explicit final-potential assertions: byte-identical output logs.
+- Independent auditor reproduced original SYM.log for m=3..12 and DIRECT.log byte-identically.
+- Independent super-root / BFS circumference transfer m=3..8: distinct unpruned complete normalized cost-vector periods verified.
+- Independent super-root / BFS orthogonal transfer n=2..6: cutoff and exact periods verified; full output and code included.
+- Independent direct literal simulation of m=4 constructions for n=6..500: PASS.
+- Replayed both saved independent superroot scripts after staging: byte-identical output, PASS.
